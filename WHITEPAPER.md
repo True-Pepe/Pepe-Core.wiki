@@ -85,31 +85,6 @@ With a total cap of **42,000,000 coins**, True Pepe Coin ensures scarcity and lo
 ## Security and Transparency  
 True Pepe Coin prioritizes security and transparency. All code is open-source and available for public review on GitHub.  
 
-- **Explorer**: [True Pepe Explorer](#)  
-
----
-
-## Getting Started  
-
-### Step 1: Download the Wallet  
-- [Windows Wallet](#)  
-- [Linux Wallet](#)  
-
-### Step 2: Start Mining  
-Follow our simple tutorials to mine True Pepe Coin and start earning rewards.
-
-### Step 3: Join the Community  
-- [Telegram](#)  
-- [Discord](#)  
-
-### Step 4: Stay Updated  
-Get the latest updates, news, and meme events directly from our official channels.  
-
----
-
+- **Explorer**: [True Pepe Explorer](http://77.105.161.218:3001/)
 ## Conclusion  
 True Pepe Coin (TPC) brings together the fun of **Pepe memes** and the strength of blockchain technology. Whether you’re here for the laughs or the long-term vision, TPC is ready to take the meme throne.
-
----
-
-## Join the Pepe Revolution and Let’s Get Slimy! 🐸👑  
